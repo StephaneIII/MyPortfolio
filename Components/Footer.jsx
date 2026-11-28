@@ -1,8 +1,11 @@
+import { useLanguage } from '../src/language';
 function Footer() {
+  const { t } = useLanguage();
+
   return (
     <footer className="cv-footer">
       <div className="container text-center">
-        <p><strong>Stephane Karlsen</strong> · Webudvikler og datamatiker</p>
+        <p><strong>Stephane Karlsen</strong> {t("· Webudvikler og datamatiker")}</p>
         <p className="footer__links">
           <a href="mailto:stk002@edu.zealand.dk">stk002@edu.zealand.dk</a>
           <span aria-hidden="true">·</span>
