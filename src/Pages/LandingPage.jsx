@@ -29,8 +29,8 @@ function LandingPage() {
         <div className="internship-banner">
           <div className="internship-banner__window">
             <p className={`internship-banner__track${bannerPaused ? ' internship-banner__track--paused' : ''}`}>
-              <span>{t("Søger praktik i foråret 2027")}</span>
-              <span aria-hidden="true">{t("Søger praktik i foråret 2027")}</span>
+              <span>{t("Søger et 10-ugers ulønnet praktikforløb fra ultimo januar 2027")}</span>
+              <span aria-hidden="true">{t("Søger et 10-ugers ulønnet praktikforløb fra ultimo januar 2027")}</span>
             </p>
           </div>
           <button

@@ -48,7 +48,7 @@ li::marker { color: var(--accent); }
 .internship-banner__window { flex: 1; min-width: 0; overflow: hidden; }
 .internship-banner__track { display: flex; width: max-content; min-width: 200%; margin: 0; animation: internship-scroll 14s linear infinite; }
 .internship-banner__track--paused { animation-play-state: paused; }
-.internship-banner__track span { flex: 1 0 50%; padding: 14px 24px; text-align: center; white-space: nowrap; font-weight: 700; }
+.internship-banner__track span { flex: 1 0 50%; padding: 14px 24px; color: #8de6b2; text-align: center; white-space: nowrap; font-weight: 700; }
 .internship-banner__toggle { flex: none; margin: 8px; padding: 6px 10px; border: 1px solid #9ab4c2; background: transparent; color: white; font: inherit; }
 .internship-banner__toggle:focus-visible { outline: 3px solid #77c9f7; outline-offset: 2px; }
 @keyframes internship-scroll { to { transform: translateX(-50%); } }

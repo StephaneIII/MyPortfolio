@@ -13,7 +13,7 @@ const translations = {
   'Professionsbachelorstuderende i webudvikling med passion for at skabe digitale løsninger, der giver værdi for brugerne.': "Bachelor's student in web development with a passion for creating digital solutions that bring value to users.",
   'Se mit CV': 'View my CV',
   'Anbefalingsbrev': 'Letter of recommendation',
-  'Søger praktik i foråret 2027': 'Seeking an internship in spring 2027',
+  'Søger et 10-ugers ulønnet praktikforløb fra ultimo januar 2027': 'Seeking a 10-week unpaid internship starting in late January 2027',
   'Sæt banneranimation på pause': 'Pause banner animation',
   'Afspil banneranimation': 'Resume banner animation',
   'Afspil': 'Resume',
